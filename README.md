@@ -6,13 +6,19 @@ Verwalte dein Aktien-, ETF- und Krypto-Portfolio mit Echtzeit-Kursen, KI-Analyse
 
 ---
 
-## Download
+## 🚧 Beta-Phase
 
-### Aktuelle Version
+AktienTracker befindet sich aktuell in der **geschlossenen Beta**.
 
-➡️ **[AktienTracker herunterladen](../../releases/latest)**
+### Beta-Tester werden
 
-Oder siehe [alle Versionen](../../releases) für ältere Releases.
+Du möchtest die App vor dem offiziellen Release testen?
+
+📧 **Schreib mir eine Nachricht:**
+- [GitHub Issue erstellen](../../issues/new?title=Beta-Tester%20Anfrage&body=Hallo,%0A%0Aich%20möchte%20gerne%20Beta-Tester%20für%20AktienTracker%20werden.%0A%0AMeine%20Erfahrung:%0A-%20%0A%0AWas%20mich%20interessiert:%0A-%20)
+- Oder direkt über GitHub: [@CrazyCreator13](https://github.com/CrazyCreator13)
+
+Ich melde mich bei dir mit Zugang zur Beta-Version!
 
 ---
 
@@ -35,24 +41,9 @@ Oder siehe [alle Versionen](../../releases) für ältere Releases.
 
 ---
 
-## Installation
-
-1. **DMG herunterladen** von der [Releases-Seite](../../releases/latest)
-2. **DMG öffnen** (Doppelklick)
-3. **AktienTracker** in den **Programme**-Ordner ziehen
-4. **App starten** – Fertig!
-
----
-
 ## Screenshots
 
 *Coming soon*
-
----
-
-## Support
-
-Bei Fragen oder Problemen: [Issue erstellen](../../issues/new)
 
 ---
 
